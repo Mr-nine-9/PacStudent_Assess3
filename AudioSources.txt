@@ -1,0 +1,48 @@
+Audio pack: 5 Chiptunes (Action)
+Creator: SubspaceAudio / Juhani Junkala
+License: CC0
+Source: https://opengameart.org/content/5-chiptunes-action
+
+Audio pack: 512 Sound Effects (8-bit style)
+Creator: SubspaceAudio
+License: CC0
+Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+
+Assessment 3 - Audio Sources
+
+All audio listed below is third-party audio.
+The audio was not created by me.
+
+=== Background Music ===
+
+Pack: 5 Chiptunes (Action)
+Creator: Juhani Junkala / SubspaceAudio
+Source: https://opengameart.org/content/5-chiptunes-action
+License: CC0
+
+Original track -> Unity asset name:
+Ending / Credits -> Music_Intro
+Title Screen -> Music_StartScene
+Level 1 -> Music_GhostNormal
+Level 2 -> Music_GhostScared
+Level 3 -> Music_GhostDead
+
+=== Sound Effects ===
+
+Pack: 512 Sound Effects (8-bit style)
+Creator: SubspaceAudio
+Source: https://opengameart.org/content/512-sound-effects-8-bit-style
+License: CC0
+
+Original file -> Unity asset name:
+Movement/sfx_movement_footsteps5 -> SFX_Move
+General Sounds/sfx_coin_cluster2 -> SFX_EatPellet
+General Sounds/sfx_coin_cluster5 -> SFX_EatGhost
+General Sounds/sfx_coin_cluster7 -> SFX_EatBonus
+General Sounds/sfx_sounds_impact11 -> SFX_HitWall
+Death Screams/sfx_deathscream_alien3 -> SFX_Death
+
+=== Modifications ===
+
+Selected audio files were copied and renamed for the project.
+No changes were made to the audio content.
