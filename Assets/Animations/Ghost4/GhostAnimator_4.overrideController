@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GhostAnimator_4
+  m_Controller: {fileID: 9100000, guid: d144e0a26fb0b0446b030efedb63b3ee, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 40012a8f466c6f343bfa296c31d7d8e2, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 654e8eb38358a574c8a874153967cba4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0aedfd829adb55e4d815e538c00eaba4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e8f608820c1449943804b8001cb8e5bd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 60c886fb879826940b660bd981596eb5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f2c08ca4771595e4a9c0b80d50db461d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 1434cf3aa1bef844eaa9db2d4c0f1f5f, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 7d8299718fcd03446869f5b366960084, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 30cd05f559cc50542b904a27c8f97a50, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1b260c848c1def24fb8684f9717163f8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c9866bde54781074e81f92831f59e09d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 99926afcc7f3d3f4db6e96a70a655c60, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 679741fa46799404f8ed2c1556f8f65d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 99e0515d9c4f8b5439328be18803a461, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6df93c274c26ea64e88da9cefc590016, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bc569191a5d425643a14729f081d7213, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 514db1333c9829844b571b01bfec9726, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9f4a99526aa280646a40ec9ea179e917, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6be5bb077e04cb3468fb2eb82fc2f4cc, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9a5dc7401860d2349bc0c76d054fb1c4, type: 2}
